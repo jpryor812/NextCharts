@@ -1,0 +1,11 @@
+.env
+venv/
+data/
+__pycache__/
+*.pyc
+
+# Xcode / macOS
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.DS_Store

@@ -1,0 +1,1198 @@
+[
+  {
+    "id": 2,
+    "hook": "Lesotho now protects 23.4% of its land — up from near-zero just twelve years ago.",
+    "hook_method": "model",
+    "headline_number": "23.4",
+    "source": "World Bank",
+    "indicator_or_slug": "ER.LND.PTLD.ZS",
+    "chart_url": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+    "embed_url": null,
+    "country_code": "LSO",
+    "country_name": "Lesotho",
+    "indicator_name": "Terrestrial protected areas (% of total land area)",
+    "year_start": 2013,
+    "year_end": 2025,
+    "value_start": 0.2,
+    "value_end": 23.4,
+    "interestingness_score": 0.8641,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Terrestrial protected areas (% of total land area): Protected Planet: The World Database on Protected Areas (CC BY 4.0).",
+    "series": [
+      {
+        "year": 2013,
+        "value": 0.2
+      },
+      {
+        "year": 2014,
+        "value": 0.3
+      },
+      {
+        "year": 2015,
+        "value": 0.3
+      },
+      {
+        "year": 2016,
+        "value": 0.3
+      },
+      {
+        "year": 2017,
+        "value": 0.3
+      },
+      {
+        "year": 2018,
+        "value": 0.3
+      },
+      {
+        "year": 2019,
+        "value": 0.3
+      },
+      {
+        "year": 2020,
+        "value": 0.5
+      },
+      {
+        "year": 2021,
+        "value": 0.5
+      },
+      {
+        "year": 2022,
+        "value": 0.5
+      },
+      {
+        "year": 2023,
+        "value": 21.3
+      },
+      {
+        "year": 2024,
+        "value": 23.4
+      },
+      {
+        "year": 2025,
+        "value": 23.4
+      }
+    ],
+    "learn_more": "**What the data shows**\nIn 2013, just 0.2% of Lesotho's land carried formal protection status — essentially nothing. By 2025, that figure had jumped to 23.4%, meaning nearly a quarter of the country is now designated as protected land. That's a more-than-hundredfold increase in twelve years.\n\n**Why it happened**\nLesotho, a small mountainous kingdom entirely surrounded by South Africa, holds critical highland watersheds that supply freshwater to millions of people across the region. International conservation funding, pressure to meet global biodiversity targets (like the UN's 30x30 goal, which aims to protect 30% of land by 2030), and partnerships with NGOs likely accelerated the country's expansion of protected zones. Governments often fast-track formal designation of areas that are already ecologically intact and sparsely developed, which Lesotho's highlands largely are.\n\n**What it means now**\nFor a country where most people depend on subsistence farming and natural resources, protected status can cut both ways — it can safeguard the water and soil that underpin livelihoods, but it can also restrict land access if communities aren't included in management. With no new context this week, the key open question is whether the designated areas have enforcement and funding behind them, or exist mainly on paper.\n\n**What to look at next**\nThe related charts on hand cover US and Chinese space launches and Puerto Rico overdose deaths — none of which connect meaningfully to Lesotho's land conservation story. To genuinely deepen this chart, you'd want data on deforestation rates, freshwater availability, or protected-area coverage across sub-Saharan Africa, none of which are currently in the catalog.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      3,
+      4
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 5,
+    "hook": "American Samoa quietly expanded its protected land 5.7x in just 12 years, covering nearly a sixth of its total territory by 2025.",
+    "hook_method": "model",
+    "headline_number": "5.7x",
+    "source": "World Bank",
+    "indicator_or_slug": "ER.LND.PTLD.ZS",
+    "chart_url": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+    "embed_url": null,
+    "country_code": "ASM",
+    "country_name": "American Samoa",
+    "indicator_name": "Terrestrial protected areas (% of total land area)",
+    "year_start": 2013,
+    "year_end": 2025,
+    "value_start": 2.9,
+    "value_end": 16.4,
+    "interestingness_score": 0.8339,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Terrestrial protected areas (% of total land area): Protected Planet: The World Database on Protected Areas (CC BY 4.0).",
+    "series": [
+      {
+        "year": 2013,
+        "value": 2.9
+      },
+      {
+        "year": 2014,
+        "value": 4.0
+      },
+      {
+        "year": 2015,
+        "value": 4.0
+      },
+      {
+        "year": 2016,
+        "value": 15.8
+      },
+      {
+        "year": 2017,
+        "value": 15.8
+      },
+      {
+        "year": 2018,
+        "value": 15.8
+      },
+      {
+        "year": 2019,
+        "value": 15.8
+      },
+      {
+        "year": 2020,
+        "value": 0.8
+      },
+      {
+        "year": 2021,
+        "value": 15.8
+      },
+      {
+        "year": 2022,
+        "value": 15.8
+      },
+      {
+        "year": 2023,
+        "value": 16.7
+      },
+      {
+        "year": 2024,
+        "value": 16.4
+      },
+      {
+        "year": 2025,
+        "value": 16.4
+      }
+    ],
+    "learn_more": "**What the data shows**\nAmerican Samoa's terrestrial protected areas jumped from 2.9% of its total land in 2013 to 16.4% by 2025—a 5.7x increase in just 12 years. That means roughly one in six acres of the territory is now under formal protection, a dramatic shift for a place covering only about 76 square miles total.\n\n**Why it happened**\nThis kind of expansion typically reflects a mix of federal conservation policy, local government commitments, and international pressure to safeguard biodiversity. American Samoa sits within one of the most ecologically rich regions on Earth—the Pacific hosts coral reefs, tropical rainforests, and endemic species found nowhere else—making it a priority target for conservation agreements. Designating national park extensions and marine-adjacent land buffers are common tools that produce exactly this kind of step-change in the numbers.\n\n**What it means now**\nNearly a sixth of American Samoa's land is now off-limits to development, logging, or extractive industries—a real constraint on future land use but also a long-term bet on eco-tourism and climate resilience. With no major new context this week, the 2025 figure stands as a benchmark: the question now is whether protection on paper translates to funded, enforced stewardship on the ground.\n\n**What to look at next**\nNeither related chart connects closely to this story—the US and China space-launch data tracks humanity's push outward, a striking contrast to this inward, preservation-focused milestone, and the Puerto Rico overdose data covers a wholly different kind of territorial crisis. Browse those if you want perspective on how U.S.-affiliated territories face radically different challenges, but return here for the conservation thread.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      3,
+      4
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 7,
+    "hook": "Haiti went from protecting almost none of its land to 8.6% — a 29x increase since 2013.",
+    "hook_method": "model",
+    "headline_number": "29x",
+    "source": "World Bank",
+    "indicator_or_slug": "ER.LND.PTLD.ZS",
+    "chart_url": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+    "embed_url": null,
+    "country_code": "HTI",
+    "country_name": "Haiti",
+    "indicator_name": "Terrestrial protected areas (% of total land area)",
+    "year_start": 2013,
+    "year_end": 2025,
+    "value_start": 0.3,
+    "value_end": 8.6,
+    "interestingness_score": 0.8305,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Terrestrial protected areas (% of total land area): Protected Planet: The World Database on Protected Areas (CC BY 4.0).",
+    "series": [
+      {
+        "year": 2013,
+        "value": 0.3
+      },
+      {
+        "year": 2014,
+        "value": 0.3
+      },
+      {
+        "year": 2015,
+        "value": 0.3
+      },
+      {
+        "year": 2016,
+        "value": 0.3
+      },
+      {
+        "year": 2017,
+        "value": 1.9
+      },
+      {
+        "year": 2018,
+        "value": 1.9
+      },
+      {
+        "year": 2019,
+        "value": 7.1
+      },
+      {
+        "year": 2020,
+        "value": 7.1
+      },
+      {
+        "year": 2021,
+        "value": 8.6
+      },
+      {
+        "year": 2022,
+        "value": 8.6
+      },
+      {
+        "year": 2023,
+        "value": 8.6
+      },
+      {
+        "year": 2024,
+        "value": 8.6
+      },
+      {
+        "year": 2025,
+        "value": 8.6
+      }
+    ],
+    "learn_more": "**What the data shows**\nHaiti's terrestrial protected areas grew from just 0.3% of total land in 2013 to 8.6% by 2025 — a roughly 29-fold increase. That means the country went from shielding a sliver of its landscape to formally protecting nearly one-twelfth of its entire landmass in about twelve years.\n\n**Why it happened**\nHaiti has faced severe deforestation for generations, driven by charcoal dependency for cooking fuel and weak land governance. International pressure, NGO partnerships, and donor-funded conservation programs likely pushed the government to designate large new protected zones — on paper, at least. It's worth noting that a legal designation doesn't automatically mean enforcement on the ground, particularly in a country with fragile institutions.\n\n**What it means now**\nThe jump to 8.6% is a real milestone, signaling that conservation has climbed the policy agenda in one of the Western Hemisphere's most ecologically stressed nations. The harder question is whether those protections are holding — illegal logging and land pressure don't stop because a boundary gets drawn on a map.\n\n**What to look at next**\nThe related charts available here — the US and China space launch data and Puerto Rico's overdose crisis — don't directly deepen Haiti's conservation story. The Puerto Rico overdose chart is the closest geographic neighbor, but it tracks a completely different crisis. To genuinely extend this story, you'd want charts on Haiti's forest cover over time or Caribbean biodiversity trends; if those appear in the catalog later, they'd be worth pairing directly with this protected-areas milestone.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      3,
+      4
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 8,
+    "hook": "Cabo Verde expanded its protected land 7.0x in just twelve years, now covering over a sixth of the country.",
+    "hook_method": "model",
+    "headline_number": "7.0x",
+    "source": "World Bank",
+    "indicator_or_slug": "ER.LND.PTLD.ZS",
+    "chart_url": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+    "embed_url": null,
+    "country_code": "CPV",
+    "country_name": "Cabo Verde",
+    "indicator_name": "Terrestrial protected areas (% of total land area)",
+    "year_start": 2013,
+    "year_end": 2025,
+    "value_start": 2.5,
+    "value_end": 17.6,
+    "interestingness_score": 0.83,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Terrestrial protected areas (% of total land area): Protected Planet: The World Database on Protected Areas (CC BY 4.0).",
+    "series": [
+      {
+        "year": 2013,
+        "value": 2.5
+      },
+      {
+        "year": 2014,
+        "value": 2.6
+      },
+      {
+        "year": 2015,
+        "value": 2.6
+      },
+      {
+        "year": 2016,
+        "value": 2.6
+      },
+      {
+        "year": 2017,
+        "value": 2.9
+      },
+      {
+        "year": 2018,
+        "value": 2.9
+      },
+      {
+        "year": 2019,
+        "value": 2.9
+      },
+      {
+        "year": 2020,
+        "value": 2.9
+      },
+      {
+        "year": 2021,
+        "value": 2.9
+      },
+      {
+        "year": 2022,
+        "value": 2.9
+      },
+      {
+        "year": 2023,
+        "value": 2.9
+      },
+      {
+        "year": 2024,
+        "value": 17.6
+      },
+      {
+        "year": 2025,
+        "value": 17.6
+      }
+    ],
+    "learn_more": "**What the data shows**\nCabo Verde's terrestrial protected areas grew from 2.5% of total land in 2013 to 17.6% by 2025, according to World Bank data. That's a sevenfold expansion in just twelve years, meaning more than one in six square kilometers of the country now sits inside a formal protected zone.\n\n**Why it happened**\nCabo Verde, a small island nation off West Africa, is acutely vulnerable to desertification, soil erosion, and biodiversity loss — pressures that tend to concentrate political will around conservation. The expansion likely reflects a combination of national policy commitments, alignment with international frameworks like the UN's biodiversity targets, and donor-supported programs that made designating protected areas both practical and financially viable for a small developing state.\n\n**What it means now**\nReaching 17.6% is a genuine milestone — it clears the older global biodiversity benchmark of protecting 17% of land, which many larger, wealthier nations still haven't hit. For Cabo Verde's ecosystems, fishing communities, and growing ecotourism sector, a bigger protected network can mean healthier coastlines, more resilient wildlife habitats, and a stronger pitch to conservation-focused travelers.\n\n**What to look at next**\nNeither related chart connects meaningfully to Cabo Verde's conservation story — the US and China space-launch charts track a completely different global trend, and Puerto Rico's overdose data covers a public health crisis with no thematic overlap. To deepen this story, you'd want charts on Cabo Verde's forest cover, marine protected areas, or biodiversity index over the same period, which would show whether the protected-area expansion is actually translating into ecological recovery on the ground.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      3,
+      4
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 10,
+    "hook": "Qatar's protected land jumped 6.5x in just 12 years, now covering over 15% of the country.",
+    "hook_method": "model",
+    "headline_number": "6.5x",
+    "source": "World Bank",
+    "indicator_or_slug": "ER.LND.PTLD.ZS",
+    "chart_url": "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+    "embed_url": null,
+    "country_code": "QAT",
+    "country_name": "Qatar",
+    "indicator_name": "Terrestrial protected areas (% of total land area)",
+    "year_start": 2013,
+    "year_end": 2025,
+    "value_start": 2.4,
+    "value_end": 15.6,
+    "interestingness_score": 0.8176,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Terrestrial protected areas (% of total land area): Protected Planet: The World Database on Protected Areas (CC BY 4.0).",
+    "series": [
+      {
+        "year": 2013,
+        "value": 2.4
+      },
+      {
+        "year": 2014,
+        "value": 2.4
+      },
+      {
+        "year": 2015,
+        "value": 2.4
+      },
+      {
+        "year": 2016,
+        "value": 2.4
+      },
+      {
+        "year": 2017,
+        "value": 13.2
+      },
+      {
+        "year": 2018,
+        "value": 13.2
+      },
+      {
+        "year": 2019,
+        "value": 13.2
+      },
+      {
+        "year": 2020,
+        "value": 15.8
+      },
+      {
+        "year": 2021,
+        "value": 15.8
+      },
+      {
+        "year": 2022,
+        "value": 15.8
+      },
+      {
+        "year": 2023,
+        "value": 15.8
+      },
+      {
+        "year": 2024,
+        "value": 15.6
+      },
+      {
+        "year": 2025,
+        "value": 15.6
+      }
+    ],
+    "learn_more": "**What the data shows**\nQatar's terrestrial protected areas grew from 2.4% of its total land area in 2013 to 15.6% in 2025 — a 6.5x increase in just twelve years. That means more than one in seven square kilometers of Qatar now falls under some form of official environmental protection.\n\n**Why it happened**\nQatar has been on an intense international image-building drive, partly linked to hosting the 2022 FIFA World Cup and its broader push to diversify beyond oil and gas. Governments in Gulf states have increasingly adopted conservation targets to meet international climate commitments and attract green investment — designating protected areas is one of the fastest, most visible levers they can pull.\n\n**What it means now**\nA jump this large this fast raises a genuine question: is the land actively managed, or is it protected mostly on paper? Legal designation and real ecological outcomes aren't the same thing, so the meaningful follow-up is whether biodiversity and habitat quality inside these zones is actually improving. Still, the policy commitment signals that Qatar is treating environmental credibility as a strategic priority.\n\n**What to look at next**\nNone of the related charts in our catalog connect closely to Qatar's conservation story this week. The US and China space-launch charts track a different kind of national ambition — resource and technology competition rather than land stewardship — and the Puerto Rico overdose chart covers a public-health crisis in a separate context entirely. Check back as new environmental or Gulf-region charts are added; comparative data on protected areas across Middle Eastern countries would be the sharpest next lens here.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      3,
+      4
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 11,
+    "hook": "Myanmar went from near-zero mobile subscriptions in 1990 to 114 per 100 people by 2024—more phones than people.",
+    "hook_method": "model",
+    "headline_number": "114",
+    "source": "World Bank",
+    "indicator_or_slug": "IT.CEL.SETS.P2",
+    "chart_url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2",
+    "embed_url": null,
+    "country_code": "MMR",
+    "country_name": "Myanmar",
+    "indicator_name": "Mobile cellular subscriptions (per 100 people)",
+    "year_start": 1990,
+    "year_end": 2024,
+    "value_start": 0.0,
+    "value_end": 114.329,
+    "interestingness_score": 0.8957,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Mobile cellular subscriptions (per 100 people): World Telecommunication/ICT Indicators Database (CC BY 4.0).",
+    "series": [
+      {
+        "year": 1990,
+        "value": 0.0
+      },
+      {
+        "year": 1991,
+        "value": 0.0
+      },
+      {
+        "year": 1992,
+        "value": 0.0
+      },
+      {
+        "year": 1993,
+        "value": 0.001538708
+      },
+      {
+        "year": 1994,
+        "value": 0.004535028
+      },
+      {
+        "year": 1995,
+        "value": 0.006450532
+      },
+      {
+        "year": 1996,
+        "value": 0.016719108
+      },
+      {
+        "year": 1997,
+        "value": 0.019312269
+      },
+      {
+        "year": 1998,
+        "value": 0.019130121
+      },
+      {
+        "year": 1999,
+        "value": 0.025285494
+      },
+      {
+        "year": 2000,
+        "value": 0.0295799320661765
+      },
+      {
+        "year": 2001,
+        "value": 0.04953121223398
+      },
+      {
+        "year": 2002,
+        "value": 0.103783791079435
+      },
+      {
+        "year": 2003,
+        "value": 0.142534824036552
+      },
+      {
+        "year": 2004,
+        "value": 0.196418976046369
+      },
+      {
+        "year": 2005,
+        "value": 0.27129940081198
+      },
+      {
+        "year": 2006,
+        "value": 0.448285852912208
+      },
+      {
+        "year": 2007,
+        "value": 0.514578241519701
+      },
+      {
+        "year": 2008,
+        "value": 0.759210538252597
+      },
+      {
+        "year": 2009,
+        "value": 1.03164871502753
+      },
+      {
+        "year": 2010,
+        "value": 1.21164199479353
+      },
+      {
+        "year": 2011,
+        "value": 2.51643773692417
+      },
+      {
+        "year": 2012,
+        "value": 7.48356366415727
+      },
+      {
+        "year": 2013,
+        "value": 13.5933519472846
+      },
+      {
+        "year": 2014,
+        "value": 57.2778336231227
+      },
+      {
+        "year": 2015,
+        "value": 80.2397229653255
+      },
+      {
+        "year": 2016,
+        "value": 98.2342601991436
+      },
+      {
+        "year": 2017,
+        "value": 92.3917955157784
+      },
+      {
+        "year": 2018,
+        "value": 116.972136284863
+      },
+      {
+        "year": 2019,
+        "value": 155.669416939698
+      },
+      {
+        "year": 2020,
+        "value": 148.158208114821
+      },
+      {
+        "year": 2021,
+        "value": 127.240645128106
+      },
+      {
+        "year": 2022,
+        "value": 107.535089476237
+      },
+      {
+        "year": 2023,
+        "value": 121.027626770248
+      },
+      {
+        "year": 2024,
+        "value": 114.329042129489
+      }
+    ],
+    "learn_more": "**What the data shows**\nMyanmar recorded essentially zero mobile cellular subscriptions per 100 people in 1990. By 2024, that figure had reached 114.329 per 100 people—meaning there are now more active SIM cards in circulation than there are people in the country, since many individuals carry multiple.\n\n**Why it happened**\nMyanmar was largely cut off from global telecoms investment during decades of military rule, leaving infrastructure almost nonexistent into the 2010s. When the government liberalized the market around 2013–2014, foreign operators entered fast, building out networks in a country where landlines had never taken hold—so mobile skipped straight past fixed-line and became *the* way people connect.\n\n**What it means now**\nCrossing 100 subscriptions per 100 people signals that mobile is genuinely ubiquitous—not just an urban luxury. For everyday life, this matters enormously: mobile banking, news, and social media all run through the phone, making it the primary window onto the digital economy for millions of people who never had a desktop computer.\n\n**What to look at next**\nThe **US annual space launches** chart shows a similarly explosive jump from near-zero to thousands—a useful mirror for understanding how fast a technology can scale once political and economic barriers fall. The **Lesotho protected areas** chart is also worth a look: it tracks another \"near-zero to significant coverage\" story, helping you see whether rapid expansion in *any* domain tends to follow the same steep S-curve pattern. Neither is about phones, but both sharpen your instinct for spotting when a slow-moving system suddenly tips.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      2,
+      3
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 12,
+    "hook": "A tiny Caribbean island territory now has a homicide rate of 76.3 per 100,000—9.9x its 1992 level, surpassing most war zones.",
+    "hook_method": "model",
+    "headline_number": "9.9x",
+    "source": "World Bank",
+    "indicator_or_slug": "VC.IHR.PSRC.P5",
+    "chart_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+    "embed_url": null,
+    "country_code": "TCA",
+    "country_name": "Turks and Caicos Islands",
+    "indicator_name": "Intentional homicides (per 100,000 people)",
+    "year_start": 1992,
+    "year_end": 2022,
+    "value_start": 7.71,
+    "value_end": 76.34,
+    "interestingness_score": 0.8897,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Intentional homicides (per 100,000 people): UNODC Research - Data Portal – Intentional Homicide (CC BY 4.0).",
+    "series": [
+      {
+        "year": 1992,
+        "value": 7.71039747098963
+      },
+      {
+        "year": 1993,
+        "value": 7.32734933137937
+      },
+      {
+        "year": 1994,
+        "value": 13.9435981455014
+      },
+      {
+        "year": 1995,
+        "value": 6.643856094077
+      },
+      {
+        "year": 1996,
+        "value": 6.34296406710856
+      },
+      {
+        "year": 1997,
+        "value": 12.134449702706
+      },
+      {
+        "year": 2002,
+        "value": 9.71015196387824
+      },
+      {
+        "year": 2007,
+        "value": 7.6133919564514
+      },
+      {
+        "year": 2008,
+        "value": 7.29195150852247
+      },
+      {
+        "year": 2009,
+        "value": 6.99581999755146
+      },
+      {
+        "year": 2013,
+        "value": 11.8860131340445
+      },
+      {
+        "year": 2014,
+        "value": 5.70613409415121
+      },
+      {
+        "year": 2019,
+        "value": 30.1166440791836
+      },
+      {
+        "year": 2020,
+        "value": 51.8187245834788
+      },
+      {
+        "year": 2021,
+        "value": 30.9436714666195
+      },
+      {
+        "year": 2022,
+        "value": 76.3400403511642
+      }
+    ],
+    "learn_more": "**What the data shows**\nThe Turks and Caicos Islands recorded an intentional homicide rate of 7.71 per 100,000 people in 1992. By 2022, that figure had climbed to 76.34 per 100,000—a nearly tenfold increase over thirty years. To put that in perspective, most countries considered extremely violent sit below 50 per 100,000.\n\n**Why it happened**\nThe Turks and Caicos sits at a geographic crossroads for drug trafficking routes moving product from South America toward the United States and Europe. Small island territories like this one are attractive to trafficking networks because they have limited law enforcement capacity relative to their coastline and remote cays. As trafficking activity intensified across the Caribbean over recent decades, so did the turf violence and organized crime that travel with it.\n\n**What it means now**\nFor a territory with a population of roughly 45,000, a rate this high means violence touches nearly everyone through proximity—a friend, a neighbor, a family member. Tourism is the economic backbone here, so sustained instability creates real pressure on the territory's livelihood, not just its safety. Without recent context suggesting a reversal, the trend remains a serious ongoing concern.\n\n**What to look at next**\nCheck out **Puerto Rico · Drug overdose deaths**, which charts a 14x rise in overdose fatalities on another Caribbean island—it shows how the same drug-trafficking geography reshapes public health and safety in parallel ways. Also worth a look: **Lesotho · Terrestrial protected areas**, because Lesotho's rapid policy turnaround demonstrates that small places *can* reverse damaging trends fast when governance is prioritized—a sharp contrast to what's unfolded in Turks and Caicos.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      2,
+      3
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 13,
+    "hook": "Chad's consumer prices are actually *falling* — inflation hit -3.9% in 2025, meaning things got cheaper there.",
+    "hook_method": "model",
+    "headline_number": "-3.9",
+    "source": "World Bank",
+    "indicator_or_slug": "FP.CPI.TOTL.ZG",
+    "chart_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+    "embed_url": null,
+    "country_code": "TCD",
+    "country_name": "Chad",
+    "indicator_name": "Inflation, consumer prices (annual %)",
+    "year_start": 1990,
+    "year_end": 2025,
+    "value_start": -0.738,
+    "value_end": -3.912,
+    "interestingness_score": 0.9087,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Inflation, consumer prices (annual %): International Financial Statistics database (CC BY 4.0).",
+    "series": [
+      {
+        "year": 1990,
+        "value": -0.738282265310918
+      },
+      {
+        "year": 1991,
+        "value": 3.19387473029496
+      },
+      {
+        "year": 1992,
+        "value": -3.11303067214949
+      },
+      {
+        "year": 1993,
+        "value": -8.427933486518
+      },
+      {
+        "year": 1994,
+        "value": 41.7248972364414
+      },
+      {
+        "year": 1995,
+        "value": 9.23032599768656
+      },
+      {
+        "year": 1996,
+        "value": 11.3308789057282
+      },
+      {
+        "year": 1997,
+        "value": 5.5722571112533
+      },
+      {
+        "year": 1998,
+        "value": 4.2588511022514
+      },
+      {
+        "year": 1999,
+        "value": -8.02505962727454
+      },
+      {
+        "year": 2000,
+        "value": 3.82260088086306
+      },
+      {
+        "year": 2001,
+        "value": 12.4312865279941
+      },
+      {
+        "year": 2002,
+        "value": 5.19181895195446
+      },
+      {
+        "year": 2003,
+        "value": -1.75256941248655
+      },
+      {
+        "year": 2004,
+        "value": -5.35540028884816
+      },
+      {
+        "year": 2005,
+        "value": 7.89036567462993
+      },
+      {
+        "year": 2006,
+        "value": 8.03628897951331
+      },
+      {
+        "year": 2007,
+        "value": -8.9747396200927
+      },
+      {
+        "year": 2008,
+        "value": 10.2969758221254
+      },
+      {
+        "year": 2009,
+        "value": 9.95242290748864
+      },
+      {
+        "year": 2010,
+        "value": -2.07786574641866
+      },
+      {
+        "year": 2011,
+        "value": 2.0292405367826
+      },
+      {
+        "year": 2012,
+        "value": 7.51662364663833
+      },
+      {
+        "year": 2013,
+        "value": 0.222671564624551
+      },
+      {
+        "year": 2014,
+        "value": 1.6819731392567
+      },
+      {
+        "year": 2015,
+        "value": 4.37712665065654
+      },
+      {
+        "year": 2016,
+        "value": -0.792440525236102
+      },
+      {
+        "year": 2017,
+        "value": -1.5370996298084
+      },
+      {
+        "year": 2018,
+        "value": 4.27462198610545
+      },
+      {
+        "year": 2019,
+        "value": -0.971939175419401
+      },
+      {
+        "year": 2020,
+        "value": 4.46414437232861
+      },
+      {
+        "year": 2021,
+        "value": -0.77284437035914
+      },
+      {
+        "year": 2022,
+        "value": 5.78802687843616
+      },
+      {
+        "year": 2023,
+        "value": 10.8363568399843
+      },
+      {
+        "year": 2024,
+        "value": 8.89950732263754
+      },
+      {
+        "year": 2025,
+        "value": -3.9119812440659
+      }
+    ],
+    "learn_more": "**What the data shows**\nChad's inflation rate landed at -3.9% in 2025, meaning consumer prices are actually falling rather than rising. That's a sharp contrast to the mild deflation of -0.738% recorded back in 1990, and it signals a prolonged, deepening downward pressure on prices across the economy.\n\n**Why it happened**\nDeflation this severe in a low-income country rarely signals a healthy economy — it typically reflects collapsed demand, currency dynamics, or supply disruptions. Chad is heavily dependent on oil revenues, and when global oil prices slump, government spending and household incomes follow, pulling demand — and prices — downward. Conflict, political instability, and weak domestic markets compound the effect, leaving fewer people with money to spend.\n\n**What it means now**\nFalling prices might sound like a win at the checkout, but sustained deflation is a warning sign. When people expect prices to keep dropping, they delay purchases, businesses cut back, wages stagnate, and the whole economy can spiral. With no new context this week, Chad's situation remains a quiet but serious concern for regional economic stability.\n\n**What to look at next**\nNone of the related charts connect directly to Chad's economic story this time — but that gap is itself worth noting. The **United States · Objects launched into space** chart illustrates how a single dominant industry can reshape a nation's economic trajectory, for better or worse — just as oil dominates Chad's. The **Puerto Rico · Drug overdose deaths** chart shows how economic stress and government dependency can produce hidden crises, a dynamic that deserves watching in fragile states like Chad too.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      2,
+      3
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 14,
+    "hook": "Antigua and Barbuda's murder rate grew 6.8x since 1990, now at a level most people associate with far more dangerous places.",
+    "hook_method": "model",
+    "headline_number": "6.8x",
+    "source": "World Bank",
+    "indicator_or_slug": "VC.IHR.PSRC.P5",
+    "chart_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+    "embed_url": null,
+    "country_code": "ATG",
+    "country_name": "Antigua and Barbuda",
+    "indicator_name": "Intentional homicides (per 100,000 people)",
+    "year_start": 1990,
+    "year_end": 2023,
+    "value_start": 1.586,
+    "value_end": 10.716,
+    "interestingness_score": 0.8817,
+    "license": "CC BY 4.0",
+    "commercial_ok": true,
+    "attribution_string": "The World Bank: Intentional homicides (per 100,000 people): UNODC Research - Data Portal – Intentional Homicide (CC BY 4.0).",
+    "series": [
+      {
+        "year": 1990,
+        "value": 1.58562786899543
+      },
+      {
+        "year": 1991,
+        "value": 4.7328316531781
+      },
+      {
+        "year": 1992,
+        "value": 3.10537307175741
+      },
+      {
+        "year": 1993,
+        "value": 6.0987695732386
+      },
+      {
+        "year": 1994,
+        "value": 7.48027078580245
+      },
+      {
+        "year": 1995,
+        "value": 10.2656606319247
+      },
+      {
+        "year": 1996,
+        "value": 4.3096327474627
+      },
+      {
+        "year": 1997,
+        "value": 1.40740010977721
+      },
+      {
+        "year": 2000,
+        "value": 6.67449807774455
+      },
+      {
+        "year": 2001,
+        "value": 9.20217171252416
+      },
+      {
+        "year": 2002,
+        "value": 6.49080901443556
+      },
+      {
+        "year": 2003,
+        "value": 6.41980381079554
+      },
+      {
+        "year": 2004,
+        "value": 5.08133308773557
+      },
+      {
+        "year": 2005,
+        "value": 3.76834714013855
+      },
+      {
+        "year": 2006,
+        "value": 13.6469654111458
+      },
+      {
+        "year": 2007,
+        "value": 20.8068148438265
+      },
+      {
+        "year": 2008,
+        "value": 19.2975685063682
+      },
+      {
+        "year": 2009,
+        "value": 19.0084706497333
+      },
+      {
+        "year": 2010,
+        "value": 7.03230759313412
+      },
+      {
+        "year": 2012,
+        "value": 11.4600045840018
+      },
+      {
+        "year": 2017,
+        "value": 22.1072644470973
+      },
+      {
+        "year": 2018,
+        "value": 13.1975452565823
+      },
+      {
+        "year": 2019,
+        "value": 3.28358699042834
+      },
+      {
+        "year": 2020,
+        "value": 9.79901138862879
+      },
+      {
+        "year": 2021,
+        "value": 17.3255801362224
+      },
+      {
+        "year": 2022,
+        "value": 10.771219302025
+      },
+      {
+        "year": 2023,
+        "value": 10.7163332993983
+      }
+    ],
+    "learn_more": "**What the data shows**\nAntigua and Barbuda's intentional homicide rate stood at 1.586 per 100,000 people in 1990 — a relatively low figure by any global standard. By 2023, that number had climbed to 10.716 per 100,000, a 6.8-fold increase over three decades. That puts the small Caribbean nation above thresholds that international researchers typically flag as indicative of a serious public safety crisis.\n\n**Why it happened**\nSmall island economies like Antigua and Barbuda are structurally vulnerable to drug trafficking routes, which expanded dramatically through the Eastern Caribbean from the 1990s onward. When trade in illicit goods takes root, it brings competition between criminal networks that tends to drive up violent crime even in places with tiny populations. A small absolute number of killings can also swing the per-capita rate sharply because the total population is under 100,000.\n\n**What it means now**\nA rate above 10 per 100,000 is the level many criminologists use as a rough benchmark for \"high violence,\" so Antigua has crossed a meaningful threshold. For residents, tourism workers, and investors, this shapes daily life and economic decisions even if the island retains its reputation as a safe destination.\n\n**What to look at next**\nThe *Puerto Rico · Drug overdose deaths* chart is the most directly relevant companion — it shows how another small Caribbean-adjacent territory experienced its own sudden, under-reported safety crisis, and raises the question of whether trafficking routes link these trends. The *Lesotho · Terrestrial protected areas* chart offers a contrasting story of rapid policy-driven change, worth examining if you're thinking about how quickly governments *can* move when they prioritize an issue.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      2,
+      3
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  },
+  {
+    "id": 15,
+    "hook": "Equatorial Guinea's CO2 emissions per capita grew 17x since 1990, driven by oil production—yet still only reached 2.6 tonnes, below the global average.",
+    "hook_method": "model",
+    "headline_number": "17x",
+    "source": "World Bank",
+    "indicator_or_slug": "EN.GHG.CO2.PC.CE.AR5",
+    "chart_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+    "embed_url": null,
+    "country_code": "GNQ",
+    "country_name": "Equatorial Guinea",
+    "indicator_name": "CO2 emissions excluding LULUCF per capita (t CO2e/capita)",
+    "year_start": 1990,
+    "year_end": 2024,
+    "value_start": 0.15,
+    "value_end": 2.551,
+    "interestingness_score": 0.8602,
+    "license": "CC BY 4.0",
+    "commercial_ok": false,
+    "attribution_string": "The World Bank: CO2 emissions excluding LULUCF per capita (t CO2e/capita): EDGAR (CC BY 4.0).",
+    "series": [
+      {
+        "year": 1990,
+        "value": 0.149913341233127
+      },
+      {
+        "year": 1991,
+        "value": 0.150543357909215
+      },
+      {
+        "year": 1992,
+        "value": 0.145075082718249
+      },
+      {
+        "year": 1993,
+        "value": 0.145654056522075
+      },
+      {
+        "year": 1994,
+        "value": 2.20253827221534
+      },
+      {
+        "year": 1995,
+        "value": 2.253423986108
+      },
+      {
+        "year": 1996,
+        "value": 2.3722307967083
+      },
+      {
+        "year": 1997,
+        "value": 3.13863182107756
+      },
+      {
+        "year": 1998,
+        "value": 3.66998506564568
+      },
+      {
+        "year": 1999,
+        "value": 3.85603419592515
+      },
+      {
+        "year": 2000,
+        "value": 3.90257636016432
+      },
+      {
+        "year": 2001,
+        "value": 4.80185000453432
+      },
+      {
+        "year": 2002,
+        "value": 4.02553019774249
+      },
+      {
+        "year": 2003,
+        "value": 4.23488728118491
+      },
+      {
+        "year": 2004,
+        "value": 6.97831022194269
+      },
+      {
+        "year": 2005,
+        "value": 6.75102679320686
+      },
+      {
+        "year": 2006,
+        "value": 6.44857387793926
+      },
+      {
+        "year": 2007,
+        "value": 6.88812444259124
+      },
+      {
+        "year": 2008,
+        "value": 6.0917632522844
+      },
+      {
+        "year": 2009,
+        "value": 4.82339546682892
+      },
+      {
+        "year": 2010,
+        "value": 4.8069734291493
+      },
+      {
+        "year": 2011,
+        "value": 4.80007408391614
+      },
+      {
+        "year": 2012,
+        "value": 4.3371269664928
+      },
+      {
+        "year": 2013,
+        "value": 4.25139167653382
+      },
+      {
+        "year": 2014,
+        "value": 4.08471612226645
+      },
+      {
+        "year": 2015,
+        "value": 3.71883517902943
+      },
+      {
+        "year": 2016,
+        "value": 3.57336561935995
+      },
+      {
+        "year": 2017,
+        "value": 3.12788819223808
+      },
+      {
+        "year": 2018,
+        "value": 3.28825022178614
+      },
+      {
+        "year": 2019,
+        "value": 3.0669803260373
+      },
+      {
+        "year": 2020,
+        "value": 2.86058347723348
+      },
+      {
+        "year": 2021,
+        "value": 2.86038210447434
+      },
+      {
+        "year": 2022,
+        "value": 2.82155421683407
+      },
+      {
+        "year": 2023,
+        "value": 2.57914675064098
+      },
+      {
+        "year": 2024,
+        "value": 2.55052004844345
+      }
+    ],
+    "learn_more": "**What the data shows**\nEquatorial Guinea's CO2 emissions per capita climbed from 0.15 tonnes in 1990 to 2.551 tonnes in 2024 — a roughly 17-fold increase over three and a half decades. Despite that dramatic growth, the country still sits below the global average per-person emissions figure.\n\n**Why it happened**\nEquatorial Guinea discovered offshore oil in the mid-1990s, transforming it almost overnight from one of Africa's poorest countries into a significant hydrocarbon producer. Oil extraction and associated gas flaring are notoriously emission-intensive, and as production infrastructure scaled up, so did the carbon footprint attached to each citizen. The growth in emissions tracks the boom-and-bust arc of the oil sector rather than broad industrialization or rising living standards for the general population.\n\n**What it means now**\nThe number tells two stories at once: a country whose energy sector has become far more carbon-intensive, but one that still emits a fraction of what richer, more industrialized nations produce per person. For climate negotiations, that context matters — Equatorial Guinea carries a small share of global responsibility even after this spike.\n\n**What to look at next**\nCheck **Puerto Rico · Drug overdose deaths** next — it traces another 14-fold surge (reaching 457 deaths) in a small place most people overlook, showing how dramatic multipliers can hide inside countries rarely in the headlines. Also glance at **Lesotho · Terrestrial protected areas**, which shows a small African nation rapidly expanding environmental protections; set against Equatorial Guinea's emissions rise, it illustrates the very different climate-related choices neighboring developing nations are making.",
+    "learn_more_updated": "2026-07-03",
+    "learn_more_trigger": "new",
+    "related_ids": [
+      1,
+      2,
+      3
+    ],
+    "updated_marker": "2026-07-01",
+    "update_kind": "extend_in_place",
+    "surfaced_at": "2026-07-03T02:08:40+00:00"
+  }
+]
